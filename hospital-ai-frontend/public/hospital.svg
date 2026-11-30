@@ -1,7 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#344E41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 6v4"/>
-  <path d="M14 8h-4"/>
-  <path d="M14 18v-4a2 2 0 0 0-4 0v4"/>
-  <path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/>
-  <path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="crestGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#344E41" />
+      <stop offset="100%" stop-color="#588157" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded Squircle Crest -->
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#crestGrad)" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="13.5" stroke="#A3B18A" stroke-opacity="0.45" stroke-width="1.5" />
+  <!-- Crisp Medical Cross -->
+  <path d="M27 17C27 15.3431 28.3431 14 30 14H34C35.6569 14 37 15.3431 37 17V27H47C48.6569 27 50 28.3431 50 30V34C50 35.6569 48.6569 37 47 37H37V47C37 48.6569 35.6569 50 34 50H30C28.3431 50 27 48.6569 27 47V37H17C15.3431 37 14 35.6569 14 34V30C14 28.3431 15.3431 27 17 27H27V17Z" fill="#F8F7F2" />
+  <!-- Sage Heartbeat Pulse Accent -->
+  <path d="M16 32H24L27.5 25L31.5 39L35.5 27.5L38.5 32H48" stroke="#588157" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

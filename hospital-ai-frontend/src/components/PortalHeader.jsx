@@ -24,59 +24,29 @@ export default function PortalHeader({
         <button
           type="button"
           onClick={() => onSelectRole('patient')}
-          className="flex items-center gap-3 text-left group w-fit"
+          className="flex items-center gap-3.5 text-left group w-fit"
         >
-          <div className="w-12 h-12 flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
-            <svg viewBox="0 0 64 64" className="w-12 h-12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <div className="w-11 h-11 flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105 drop-shadow-sm">
+            <svg viewBox="0 0 64 64" className="w-11 h-11" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="headerCrestGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#344E41" />
+                  <stop offset="100%" stopColor="#588157" />
+                </linearGradient>
+              </defs>
+              <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#headerCrestGrad)" />
+              <rect x="6.5" y="6.5" width="51" height="51" rx="13.5" stroke="#A3B18A" strokeOpacity="0.45" strokeWidth="1.5" />
               <path
-                d="M32 8C26 8 23 13 26 20C29 27 35 27 38 20C41 13 38 8 32 8Z"
-                stroke="#344E41"
-                strokeWidth="2.4"
-                fill="#DAD7CD"
-                fillOpacity="0.65"
+                d="M27 17C27 15.3431 28.3431 14 30 14H34C35.6569 14 37 15.3431 37 17V27H47C48.6569 27 50 28.3431 50 30V34C50 35.6569 48.6569 37 47 37H37V47C37 48.6569 35.6569 50 34 50H30C28.3431 50 27 48.6569 27 47V37H17C15.3431 37 14 35.6569 14 34V30C14 28.3431 15.3431 27 17 27H27V17Z"
+                fill="#F8F7F2"
               />
               <path
-                d="M32 56C26 56 23 51 26 44C29 37 35 37 38 44C41 51 38 56 32 56Z"
-                stroke="#344E41"
-                strokeWidth="2.4"
-                fill="#DAD7CD"
-                fillOpacity="0.65"
-              />
-              <path
-                d="M8 32C8 26 13 23 20 26C27 29 27 35 20 38C13 41 8 38 8 32Z"
-                stroke="#344E41"
-                strokeWidth="2.4"
-                fill="#DAD7CD"
-                fillOpacity="0.65"
-              />
-              <path
-                d="M56 32C56 26 51 23 44 26C37 29 37 35 44 38C51 41 56 38 56 32Z"
-                stroke="#344E41"
-                strokeWidth="2.4"
-                fill="#DAD7CD"
-                fillOpacity="0.65"
-              />
-              <path
-                d="M15 15C19 11 24 13 26 20C28 27 23 30 17 26C11 22 11 19 15 15Z"
+                d="M16 32H24L27.5 25L31.5 39L35.5 27.5L38.5 32H48"
                 stroke="#588157"
-                strokeWidth="2"
+                strokeWidth="2.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
               />
-              <path
-                d="M49 15C45 11 40 13 38 20C36 27 41 30 47 26C53 22 53 19 49 15Z"
-                stroke="#588157"
-                strokeWidth="2"
-              />
-              <path
-                d="M15 49C19 53 24 51 26 44C28 37 23 34 17 38C11 42 11 45 15 49Z"
-                stroke="#588157"
-                strokeWidth="2"
-              />
-              <path
-                d="M49 49C45 53 40 51 38 44C36 37 41 34 47 38C53 42 53 45 49 49Z"
-                stroke="#588157"
-                strokeWidth="2"
-              />
-              <circle cx="32" cy="32" r="5" fill="#344E41" />
             </svg>
           </div>
           <div className="leading-none">
